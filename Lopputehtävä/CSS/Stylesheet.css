@@ -1,0 +1,51 @@
+body
+{
+    font-family: "Akatab", "Alata", "Afacad", sans-serif;
+    background: linear-gradient(to right, rgb(255, 255, 255), rgb(192, 192, 192),
+                rgb(123, 123, 123), rgb(73, 73, 73), rgb(0, 0, 0));
+    margin-left: 20px;
+
+}
+
+div
+{
+    margin: 20px, 20px, 0px, 20px;
+    font-family: sans-serif;
+}
+
+img
+{
+    height: 350px;
+    width: 600px;
+    border-radius: 20px;
+    display: block;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+
+}
+ 
+input
+{
+    width: 250px;
+    margin-right: 20px;
+    border-radius: 5px;
+    background: linear-gradient(to right,rgb(255, 255, 255), rgb(82, 82, 82));
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    border: solid, black, 1px;
+}
+
+input::placeholder
+{
+    color: black;
+}
+
+button
+{
+    color: rgb(255, 255, 255);
+    background: linear-gradient(to right, rgb(64, 64, 64), rgb(0, 0, 0));
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    border: solid, black, 1px;
+}
+
+

@@ -1,0 +1,52 @@
+h2
+{
+    font-family: "Akatab", sans-serif;
+    background-color: grey;
+    display: block;
+    max-width: 150px;
+}
+
+.Lumi
+{
+ color: white;
+}
+
+.Joulu
+{
+    background-color: red;
+}
+
+.Aurinko
+{
+    color: yellow;
+}
+
+.Meri
+{
+    background-color: blue;
+}
+
+.Kulta
+{
+    background-color: yellow;
+}
+
+#Appelsiini
+{
+    color: orange;
+}
+
+#Musta
+{
+    background-color: black;
+}
+
+#Tuli
+{
+    color: red;
+}
+
+#Mustikka
+{
+    color: purple;
+}

@@ -1,0 +1,28 @@
+#Tausta
+{
+    background-color: rgb(52, 75, 44);
+    border: solid 15px;
+    border-color: chocolate;
+    width: 900px; height: 400px;
+
+}
+
+
+div
+{
+    border: 20px;
+    padding: 20px;
+    display: inline-block;
+    margin: 30px 50px 30px 50px;
+    padding: 15px;
+    background-color: rgb(95, 95, 75);
+    border: solid 10px orange;
+    box-sizing: border-box;*/
+}
+
+
+.Kuvat
+{
+    width: 250px; height: 175px;
+}
+
